@@ -545,7 +545,7 @@ def main():
     glutInitDisplayMode(GLUT_DOUBLE|GLUT_RGB|GLUT_DEPTH)
     glutInitWindowSize(W,H)
     glutInitWindowPosition(80,60)
-    glutCreateWindow(b"Black Hole Visualizer - PyOpenGL")
+    glutCreateWindow(b"Black Hole Visualizer")
     init_gl()
 
     glMatrixMode(GL_PROJECTION); glLoadIdentity()
